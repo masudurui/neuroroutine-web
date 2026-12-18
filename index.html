@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NeuroRoutine</title>
+<meta name="description" content="NeuroRoutine: calm, private daily routines for kids, one clear step at a time.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f0f10);--ink:light-dark(#16181d,#f2f2f3);--mute:light-dark(#596070,#a3a7b2);--line:light-dark(#e1e2e6,#2e2f33);--panel:light-dark(#f5f5f5,#1c1d20);--acc:light-dark(#0060e6,#5aabff);--acc-ink:light-dark(#ffffff,#0b0b0c)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "DM Sans",ui-sans-serif,system-ui,-apple-system,sans-serif;overflow-x:clip}
+a{color:var(--acc);text-underline-offset:3px}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:6px}
+header,main,footer{max-width:760px;margin:0 auto;padding-inline:24px}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:28px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:600;font-size:17px;color:var(--ink);text-decoration:none}
+.mark{width:28px;height:28px;border-radius:8px;background:var(--acc);display:grid;place-items:center}
+nav{display:flex;gap:20px;font-size:15px}
+nav a{color:var(--mute);text-decoration:none}nav a[aria-current]{color:var(--ink)}nav a:hover{color:var(--ink)}
+h1{font-family:Fraunces,Georgia,"Times New Roman",serif;font-size:clamp(32px,6vw,48px);line-height:1.08;font-weight:600;letter-spacing:-.02em;margin:40px 0 16px;text-wrap:balance}
+h2{font-family:Fraunces,Georgia,"Times New Roman",serif;font-size:22px;font-weight:600;letter-spacing:-.01em;margin:40px 0 8px}
+.lede{font-size:19px;color:var(--mute);margin:0 0 32px;max-width:36em}
+p,li{max-width:66ch}
+main ul{padding-left:20px}main li{margin:4px 0}
+.date{color:var(--mute);font-size:14px}
+.note{color:var(--mute);font-size:15px}
+.fig{background:var(--panel);border-radius:20px;padding:28px;margin:0 0 40px}
+.fig svg{display:block;width:100%;height:auto;max-height:260px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:20px 0 0;padding:0;list-style:none}
+.facts li{background:var(--bg);border-radius:12px;padding:12px 14px;font-size:15px;line-height:1.35}
+.facts b{display:block;font-weight:600}.facts span{color:var(--mute);font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:0 0 40px;padding:0;list-style:none}
+.cards li{background:var(--panel);border-radius:16px;padding:18px 20px;margin:0}
+.cards b{display:block;font-weight:600;font-size:17px;margin-bottom:2px}.cards span{color:var(--mute);font-size:15px}
+.links{display:grid;gap:12px;margin:0 0 40px;padding:0;list-style:none}
+.links a{display:block;background:var(--panel);border-radius:16px;padding:18px 20px;color:var(--ink);text-decoration:none;font-weight:600;font-size:18px}
+.links span{display:block;color:var(--mute);font-weight:400;font-size:15px}.links a:hover{outline:1px solid var(--line)}
+.contact{background:var(--panel);border-radius:16px;padding:18px 20px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin:0 0 12px}
+.contact b{flex:1 1 100%}
+.contact a{font-weight:600;overflow-wrap:anywhere}
+.btn{font:inherit;font-weight:600;font-size:14px;background:var(--acc);color:var(--acc-ink);border:0;border-radius:10px;min-height:40px;padding:0 16px;cursor:pointer}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:16px 28px 16px 0;font-weight:600;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:14px;font-size:22px;font-weight:400;color:var(--mute);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details>div{padding:0 0 16px;color:var(--ink)}
+details p{margin:0 0 10px}
+footer{border-top:1px solid var(--line);margin-top:64px;padding-block:28px 48px;color:var(--mute);font-size:14px;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+footer a{color:var(--mute)}
+@media(prefers-reduced-motion:reduce){summary::after{transition:none}}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="./"><span class="mark" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3.5 8.5l3 3 6-7" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>NeuroRoutine</a>
+  <nav><a href="privacy.html">Privacy</a><a href="support.html">Support</a></nav>
+</header>
+<main>
+  <h1>NeuroRoutine</h1>
+  <p class="lede">Calm daily routines for kids, one clear step at a time. A private routine companion for parents. Everything stays on your phone.</p>
+  <ul class="cards">
+    <li><b>A routine for every part of the day</b><span>Morning, Afternoon, Evening and Bedtime, each with its own steps to check off.</span></li>
+    <li><b>A calm view for your child</b><span>One big step at a time, with a picture. Swipe up for the next one.</span></li>
+    <li><b>Your own photos</b><span>Add a photo of the real fan, door or toy so the step looks familiar.</span></li>
+    <li><b>OT and therapy notes</b><span>Write down what was practised and what to try at home. Home practice goes to Today.</span></li>
+    <li><b>Week and Insights</b><span>See how the week is going and what is working over days, weeks and months.</span></li>
+    <li><b>Private by design</b><span>No account, no ads, no tracking. Your routines and photos never leave your phone.</span></li>
+  </ul>
+  <ul class="links">
+    <li><a href="privacy.html">Privacy policy<span>NeuroRoutine collects no data.</span></a></li>
+    <li><a href="support.html">Support<span>Backups, reminders, photos and how to get in touch.</span></a></li>
+  </ul>
+  <p class="note">NeuroRoutine is a daily planning companion for home. It is not a medical device. It does not diagnose or treat any condition, and it does not replace advice from your child's doctor or therapist.</p>
+</main>
+<footer><span>© 2026 NeuroRoutine</span><span><a href="privacy.html">Privacy</a> · <a href="support.html">Support</a></span></footer>
+</body>
+</html>

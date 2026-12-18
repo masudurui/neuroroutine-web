@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NeuroRoutine support</title>
+<meta name="description" content="Help with backups, photos, reminders and contact for NeuroRoutine.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f0f10);--ink:light-dark(#16181d,#f2f2f3);--mute:light-dark(#596070,#a3a7b2);--line:light-dark(#e1e2e6,#2e2f33);--panel:light-dark(#f5f5f5,#1c1d20);--acc:light-dark(#0060e6,#5aabff);--acc-ink:light-dark(#ffffff,#0b0b0c)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "DM Sans",ui-sans-serif,system-ui,-apple-system,sans-serif;overflow-x:clip}
+a{color:var(--acc);text-underline-offset:3px}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:6px}
+header,main,footer{max-width:760px;margin:0 auto;padding-inline:24px}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:28px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:600;font-size:17px;color:var(--ink);text-decoration:none}
+.mark{width:28px;height:28px;border-radius:8px;background:var(--acc);display:grid;place-items:center}
+nav{display:flex;gap:20px;font-size:15px}
+nav a{color:var(--mute);text-decoration:none}nav a[aria-current]{color:var(--ink)}nav a:hover{color:var(--ink)}
+h1{font-family:Fraunces,Georgia,"Times New Roman",serif;font-size:clamp(32px,6vw,48px);line-height:1.08;font-weight:600;letter-spacing:-.02em;margin:40px 0 16px;text-wrap:balance}
+h2{font-family:Fraunces,Georgia,"Times New Roman",serif;font-size:22px;font-weight:600;letter-spacing:-.01em;margin:40px 0 8px}
+.lede{font-size:19px;color:var(--mute);margin:0 0 32px;max-width:36em}
+p,li{max-width:66ch}
+main ul{padding-left:20px}main li{margin:4px 0}
+.date{color:var(--mute);font-size:14px}
+.note{color:var(--mute);font-size:15px}
+.fig{background:var(--panel);border-radius:20px;padding:28px;margin:0 0 40px}
+.fig svg{display:block;width:100%;height:auto;max-height:260px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:20px 0 0;padding:0;list-style:none}
+.facts li{background:var(--bg);border-radius:12px;padding:12px 14px;font-size:15px;line-height:1.35}
+.facts b{display:block;font-weight:600}.facts span{color:var(--mute);font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:0 0 40px;padding:0;list-style:none}
+.cards li{background:var(--panel);border-radius:16px;padding:18px 20px;margin:0}
+.cards b{display:block;font-weight:600;font-size:17px;margin-bottom:2px}.cards span{color:var(--mute);font-size:15px}
+.links{display:grid;gap:12px;margin:0 0 40px;padding:0;list-style:none}
+.links a{display:block;background:var(--panel);border-radius:16px;padding:18px 20px;color:var(--ink);text-decoration:none;font-weight:600;font-size:18px}
+.links span{display:block;color:var(--mute);font-weight:400;font-size:15px}.links a:hover{outline:1px solid var(--line)}
+.contact{background:var(--panel);border-radius:16px;padding:18px 20px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin:0 0 12px}
+.contact b{flex:1 1 100%}
+.contact a{font-weight:600;overflow-wrap:anywhere}
+.btn{font:inherit;font-weight:600;font-size:14px;background:var(--acc);color:var(--acc-ink);border:0;border-radius:10px;min-height:40px;padding:0 16px;cursor:pointer}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:16px 28px 16px 0;font-weight:600;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:14px;font-size:22px;font-weight:400;color:var(--mute);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details>div{padding:0 0 16px;color:var(--ink)}
+details p{margin:0 0 10px}
+footer{border-top:1px solid var(--line);margin-top:64px;padding-block:28px 48px;color:var(--mute);font-size:14px;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+footer a{color:var(--mute)}
+@media(prefers-reduced-motion:reduce){summary::after{transition:none}}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="./"><span class="mark" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3.5 8.5l3 3 6-7" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>NeuroRoutine</a>
+  <nav><a href="privacy.html">Privacy</a><a href="support.html" aria-current="page">Support</a></nav>
+</header>
+<main>
+  <h1>NeuroRoutine support</h1>
+  <p class="lede">Answers to common questions about NeuroRoutine. Can't find what you need? Write to us and we'll reply as soon as we can.</p>
+
+  <div class="contact">
+    <b>Email support</b>
+    <a href="mailto:heyuigeek@gmail.com" id="addr">heyuigeek@gmail.com</a>
+    <button class="btn" id="copy" type="button">Copy address</button>
+  </div>
+  <p class="note">When you write, it helps to include your NeuroRoutine version (Settings, About) and your iOS version.</p>
+
+  <h2>Questions</h2>
+  <details>
+    <summary>How do I back up my routines and notes?</summary>
+    <div>
+      <p>NeuroRoutine keeps everything on your phone, so a backup is a file you save yourself. Open Settings, choose Backup and data, then tap Export backup. You can save the file to Files, AirDrop it, or send it to your child's therapist.</p>
+      <p>The backup holds your routines, check marks, notes, moods and OT notes. Photos are stored separately on the phone and are not inside the backup file.</p>
+    </div>
+  </details>
+  <details>
+    <summary>How do I move to a new phone?</summary>
+    <div>
+      <ol>
+        <li>On the old phone, open Settings, then Backup and data, and tap Export backup.</li>
+        <li>Send the file to the new phone (AirDrop, Files or Messages all work).</li>
+        <li>Install NeuroRoutine on the new phone, open Settings, then Backup and data, tap Import backup and pick the file.</li>
+      </ol>
+      <p>Photos do not travel with the backup, so add them again to the steps that use them.</p>
+    </div>
+  </details>
+  <details>
+    <summary>How do I add my own photo to a step?</summary>
+    <div>
+      <p>Open a step and add a photo from your library. In the Child tab, your photo then replaces the built-in picture for that step. Your phone asks for photo access the first time.</p>
+    </div>
+  </details>
+  <details>
+    <summary>How do reminders work?</summary>
+    <div>
+      <p>Open Settings, then Reminders, and choose a time. Each reminder repeats every day at that time, and you can add your own. Your phone asks for permission to show notifications the first time. If you change your mind later, open your phone's Settings, choose NeuroRoutine, then Notifications.</p>
+    </div>
+  </details>
+  <details>
+    <summary>What is the Child tab?</summary>
+    <div>
+      <p>A calm view that shows one big step at a time, with a picture. Swipe up for the next step when your child is ready.</p>
+    </div>
+  </details>
+  <details>
+    <summary>What are OT notes?</summary>
+    <div>
+      <p>After a therapy session you can write down what was practised, what was hard or skipped, and what to try at home. Lines you add under home practice appear on Today as steps, so they are not forgotten.</p>
+    </div>
+  </details>
+  <details>
+    <summary>How do I change the look of the app?</summary>
+    <div>
+      <p>Open Settings, then Appearance, and choose Black, White, Soft white or Warm paper.</p>
+    </div>
+  </details>
+  <details>
+    <summary>How do I clear today’s check marks?</summary>
+    <div>
+      <p>Open Settings, then Backup and data, and tap Reset today’s checks. This only clears today's check marks. Your routines and notes stay.</p>
+    </div>
+  </details>
+  <details>
+    <summary>Does NeuroRoutine sync between my devices?</summary>
+    <div>
+      <p>No. NeuroRoutine keeps everything on one phone and never connects to a server. To move your data, use Export backup and Import backup as described above.</p>
+    </div>
+  </details>
+  <details>
+    <summary>What happens to my data if I delete the app?</summary>
+    <div>
+      <p>Because everything is stored only on your phone, deleting the app removes its data. If you want to keep it, tap Export backup first and save the file somewhere safe.</p>
+    </div>
+  </details>
+  <details>
+    <summary>Does NeuroRoutine collect any of my data?</summary>
+    <div>
+      <p>No. There are no accounts, no analytics and no tracking. Read the full <a href="privacy.html">privacy policy</a>.</p>
+    </div>
+  </details>
+  <details>
+    <summary>Is NeuroRoutine a medical app?</summary>
+    <div>
+      <p>No. It is a daily routine and practice companion for home. It does not diagnose or treat any condition, and it does not replace advice from your child's doctor or therapist.</p>
+    </div>
+  </details>
+  <script>
+  (function(){
+    var b=document.getElementById('copy'),a=document.getElementById('addr');
+    if(!b||!a)return;
+    b.addEventListener('click',function(){
+      var t=a.textContent.trim();
+      function ok(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy address';},1600);}
+      if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok,function(){});}
+    });
+  })();
+  </script>
+</main>
+<footer><span>© 2026 NeuroRoutine</span><span><a href="privacy.html">Privacy</a> · <a href="support.html">Support</a></span></footer>
+</body>
+</html>
