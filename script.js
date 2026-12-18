@@ -517,7 +517,7 @@
 
   function measureChip() {
     if (!wrap || !words.length) return;
-    var w = words[state.routine].offsetWidth;
+    var w = Math.ceil(words[state.routine].getBoundingClientRect().width);
     if (w) wrap.style.width = w + "px";
   }
 
@@ -542,7 +542,18 @@
       }, 520);
       setRoutine((state.routine + 1) % ROUTINES.length);
     });
-    if (document.fonts && document.fonts.ready) document.fonts.ready.then(measureChip);
+    /* The words are wider or narrower once the web fonts arrive, so measure again then. */
+    if (document.fonts) {
+      if (document.fonts.ready) document.fonts.ready.then(measureChip);
+      if (document.fonts.addEventListener) document.fonts.addEventListener("loadingdone", measureChip);
+    }
+    window.addEventListener("load", measureChip);
+    if (window.ResizeObserver) {
+      var watch = new ResizeObserver(measureChip);
+      words.forEach(function (w) {
+        watch.observe(w);
+      });
+    }
     window.addEventListener("resize", measureChip);
   }
 
