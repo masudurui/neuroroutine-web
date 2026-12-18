@@ -1,122 +1,87 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+<!-- Icons: Ionicons by Ionic (MIT). Fonts: Fraunces and Google Sans Flex (SIL OFL 1.1). See README.md. -->
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NeuroRoutine privacy policy</title>
-<meta name="description" content="NeuroRoutine collects no data. Routines, notes and photos stay on your phone.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f0f10);--ink:light-dark(#16181d,#f2f2f3);--mute:light-dark(#596070,#a3a7b2);--line:light-dark(#e1e2e6,#2e2f33);--panel:light-dark(#f5f5f5,#1c1d20);--acc:light-dark(#0060e6,#5aabff);--acc-ink:light-dark(#ffffff,#0b0b0c)}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "DM Sans",ui-sans-serif,system-ui,-apple-system,sans-serif;overflow-x:clip}
-a{color:var(--acc);text-underline-offset:3px}
-a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:6px}
-header,main,footer{max-width:760px;margin:0 auto;padding-inline:24px}
-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:28px}
-.brand{display:flex;align-items:center;gap:10px;font-weight:600;font-size:17px;color:var(--ink);text-decoration:none}
-.mark{width:28px;height:28px;border-radius:8px;background:var(--acc);display:grid;place-items:center}
-nav{display:flex;gap:20px;font-size:15px}
-nav a{color:var(--mute);text-decoration:none}nav a[aria-current]{color:var(--ink)}nav a:hover{color:var(--ink)}
-h1{font-family:Fraunces,Georgia,"Times New Roman",serif;font-size:clamp(32px,6vw,48px);line-height:1.08;font-weight:600;letter-spacing:-.02em;margin:40px 0 16px;text-wrap:balance}
-h2{font-family:Fraunces,Georgia,"Times New Roman",serif;font-size:22px;font-weight:600;letter-spacing:-.01em;margin:40px 0 8px}
-.lede{font-size:19px;color:var(--mute);margin:0 0 32px;max-width:36em}
-p,li{max-width:66ch}
-main ul{padding-left:20px}main li{margin:4px 0}
-.date{color:var(--mute);font-size:14px}
-.note{color:var(--mute);font-size:15px}
-.fig{background:var(--panel);border-radius:20px;padding:28px;margin:0 0 40px}
-.fig svg{display:block;width:100%;height:auto;max-height:260px}
-.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:20px 0 0;padding:0;list-style:none}
-.facts li{background:var(--bg);border-radius:12px;padding:12px 14px;font-size:15px;line-height:1.35}
-.facts b{display:block;font-weight:600}.facts span{color:var(--mute);font-size:14px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:0 0 40px;padding:0;list-style:none}
-.cards li{background:var(--panel);border-radius:16px;padding:18px 20px;margin:0}
-.cards b{display:block;font-weight:600;font-size:17px;margin-bottom:2px}.cards span{color:var(--mute);font-size:15px}
-.links{display:grid;gap:12px;margin:0 0 40px;padding:0;list-style:none}
-.links a{display:block;background:var(--panel);border-radius:16px;padding:18px 20px;color:var(--ink);text-decoration:none;font-weight:600;font-size:18px}
-.links span{display:block;color:var(--mute);font-weight:400;font-size:15px}.links a:hover{outline:1px solid var(--line)}
-.contact{background:var(--panel);border-radius:16px;padding:18px 20px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin:0 0 12px}
-.contact b{flex:1 1 100%}
-.contact a{font-weight:600;overflow-wrap:anywhere}
-.btn{font:inherit;font-weight:600;font-size:14px;background:var(--acc);color:var(--acc-ink);border:0;border-radius:10px;min-height:40px;padding:0 16px;cursor:pointer}
-details{border-bottom:1px solid var(--line)}
-summary{cursor:pointer;list-style:none;padding:16px 28px 16px 0;font-weight:600;position:relative}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";position:absolute;right:4px;top:14px;font-size:22px;font-weight:400;color:var(--mute);transition:transform .2s}
-details[open] summary::after{transform:rotate(45deg)}
-details>div{padding:0 0 16px;color:var(--ink)}
-details p{margin:0 0 10px}
-footer{border-top:1px solid var(--line);margin-top:64px;padding-block:28px 48px;color:var(--mute);font-size:14px;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
-footer a{color:var(--mute)}
-@media(prefers-reduced-motion:reduce){summary::after{transition:none}}
-</style>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Privacy · NeuroRoutine</title>
+<meta name="description" content="How NeuroRoutine and this website handle your information.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f1f3f6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#161616" media="(prefers-color-scheme: dark)">
+<meta property="og:title" content="Privacy · NeuroRoutine">
+<meta property="og:description" content="How NeuroRoutine and this website handle your information.">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script>document.documentElement.classList.add("js")</script>
+<script src="theme.js"></script>
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<header>
-  <a class="brand" href="./"><span class="mark" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3.5 8.5l3 3 6-7" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>NeuroRoutine</a>
-  <nav><a href="privacy.html" aria-current="page">Privacy</a><a href="support.html">Support</a></nav>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="i-checkmark" viewBox="0 0 512 512"><path d="M411 177Q411 177 411 177Q416 175 420 177Q428 179 431 187Q434 195 429.5 201Q425 207 313 334.5Q201 462 199 462Q194 465 188 463Q184 462 133.5 411.5Q83 361 81 359Q77 350 83 343Q91 332 103 338Q105 339 148 382Q148 382 191 425L193 422Q195 420 299.5 300.5Q404 181 406 179.5Q408 178 411 177Z"/></symbol><symbol id="i-mail" viewBox="0 0 512 512"><path d="M79 145Q81 144 258 145H436L443 147Q475 160 480 195Q480 202 480 325V448L478 455Q470 480 447 491Q439 495 419.5 495.5Q400 496 256 496Q111 496 92 495.5Q73 495 64 490Q41 479 34 453Q32 448 32 320Q32 214 32.5 200Q33 186 37 176Q49 151 79 145ZM119 210Q119 210 119 210Q114 207 107.5 208.5Q101 210 98 216Q92 227 101 236Q105 239 176 294Q247 349 249 350Q256 354 263 350Q267 348 339.5 291.5Q412 235 414 232Q421 219 409 211Q401 206 393 210Q390 211 323 264Q323 264 256 316L189 264Q122 212 119 210Z"/></symbol><symbol id="i-sunny" viewBox="0 0 512 512"><path d="M246 93Q250 90 256 90Q262 90 266 93Q275 97 277 107Q278 110 278 138Q278 162 277 166.5Q276 171 270 176Q262 183 251.5 181Q241 179 236 169Q234 166 234 138Q234 110 235 107Q237 97 246 93ZM102 152Q109 150 116 152Q121 154 140.5 173Q160 192 162 196Q167 204 163 214Q160 223 151 227Q142 231 133 227Q129 224 109.5 204.5Q90 185 88 181Q86 173 89 165Q92 155 102 152ZM396 152Q403 150 409 152Q420 155 423 165Q426 173 424 181Q422 185 402 205Q386 221 381 225Q376 229 370 229Q360 229 353.5 222Q347 215 348 205Q348 200 350 196Q352 192 371.5 173Q391 154 396 152ZM238 220Q244 219 255.5 219Q267 219 274 220Q297 224 316.5 238Q336 252 346 273Q358 295 358 320Q358 361 330 390Q299 422 256 422Q231 422 209 410Q184 397 169 372.5Q154 348 154 320Q154 295 166 273Q176 253 195.5 238.5Q215 224 238 220ZM43 299Q46 298 72 298Q95 298 100.5 299Q106 300 111 305Q121 314 117 327Q114 335 105 340Q102 342 72 342H42L38 339Q29 334 27 325Q25 316 30 308Q34 301 43 299ZM409 299Q413 298 442 298H470L474 301Q489 309 485 324Q483 334 474 339L470 342H440Q410 342 407 340Q398 335 395 327Q393 320 395 313Q398 303 409 299ZM134 413Q143 409 152 413Q165 419 165 434Q165 440 161.5 445Q158 450 142 465Q123 484 120 486Q111 491 101 487.5Q91 484 88 474Q85 465 90 456Q92 452 111.5 433.5Q131 415 134 413ZM364 412Q369 410 376 413Q381 414 400.5 433.5Q420 453 422 456Q427 465 424 474Q421 484 411 487.5Q401 491 392 486Q389 484 369.5 464.5Q350 445 349 440Q346 431 350 423Q354 415 364 412ZM247 460Q247 460 247 460Q251 458 256 458Q269 458 276 471Q278 474 278 504Q278 504 278 534L275 538Q269 550 256 550Q243 550 237 538Q237 538 234 534V504Q234 474 236 471Q240 463 247 460Z"/></symbol></defs></svg>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap top">
+  <a class="logo" href="index.html" aria-label="NeuroRoutine home"><span class="logo-mark"><svg class="ic" aria-hidden="true"><use href="#i-sunny"/></svg></span>NeuroRoutine</a>
+  <nav class="nav" aria-label="Site">
+    <a class="nav-text" href="privacy.html" aria-current="page">Privacy</a>
+    <a class="nav-text" href="support.html">Support</a>
+    <a class="btn btn-sm" href="mailto:heyuigeek@gmail.com"><span>Write<span class="nav-long"> to us</span></span></a>
+  </nav>
 </header>
-<main>
-  <h1>NeuroRoutine collects no data.</h1>
-  <p class="lede">Your routines, notes and photos live only on your phone. NeuroRoutine has no accounts, no servers, and contains no analytics or tracking.</p>
-  <div class="fig">
-    <svg viewBox="0 0 640 220" role="img" aria-label="Diagram: your routines, notes and photos stay inside your phone. The path to the internet is closed.">
-      <rect x="20" y="20" width="360" height="180" rx="18" fill="none" stroke="var(--acc)" stroke-width="2"/>
-      <text x="44" y="54" fill="var(--ink)" font-size="16" font-weight="600" font-family="DM Sans,system-ui,sans-serif">Your phone</text>
-      <g font-family="DM Sans,system-ui,sans-serif" font-size="14" fill="var(--ink)">
-        <rect x="44" y="72" width="156" height="44" rx="10" fill="var(--bg)"/><text x="62" y="99">Routines &amp; notes</text>
-        <rect x="216" y="72" width="140" height="44" rx="10" fill="var(--bg)"/><text x="234" y="99">Photos you add</text>
-        <rect x="44" y="132" width="312" height="44" rx="10" fill="var(--bg)"/><text x="62" y="159">Backups: files you choose and save</text>
-      </g>
-      <line x1="380" y1="110" x2="520" y2="110" stroke="var(--mute)" stroke-width="2" stroke-dasharray="6 6"/>
-      <circle cx="450" cy="110" r="16" fill="var(--panel)" stroke="var(--mute)" stroke-width="2"/>
-      <path d="M443 103l14 14M457 103l-14 14" stroke="var(--mute)" stroke-width="2" stroke-linecap="round"/>
-      <circle cx="572" cy="110" r="44" fill="none" stroke="var(--line)" stroke-width="2"/>
-      <text x="572" y="106" text-anchor="middle" fill="var(--mute)" font-size="14" font-family="DM Sans,system-ui,sans-serif">Internet</text>
-      <text x="572" y="124" text-anchor="middle" fill="var(--mute)" font-size="13" font-family="DM Sans,system-ui,sans-serif">never used</text>
-    </svg>
-    <ul class="facts">
-      <li><b>No accounts</b><span>Nothing to sign up for</span></li>
-      <li><b>No servers</b><span>Nothing is uploaded</span></li>
-      <li><b>No analytics</b><span>No tracking, ads or crash reporting tools</span></li>
-      <li><b>No sharing</b><span>Nothing is sold or sent to anyone</span></li>
+<main id="main" class="wrap prose">
+  <h1>Privacy</h1>
+  <p class="updated">Last updated 18 December 2026 · Applies to NeuroRoutine 1.0.0 and later</p>
+
+  <div class="summary">
+    <h2>The short version</h2>
+    <ul>
+      <li>The app has no account. Everything you add stays on your phone.</li>
+      <li>The app does not upload your data, and it has no ads, analytics or trackers.</li>
+      <li>This website has no cookies, no analytics and no forms.</li>
+      <li>NeuroRoutine collects no data. On the App Store its privacy label is “Data Not Collected”.</li>
     </ul>
   </div>
-  <p class="date">Effective 18 December 2026 · Applies to NeuroRoutine version 1.0.0 and later</p>
 
-  <h2>What NeuroRoutine stores, and where</h2>
-  <p>Everything you enter (routines and steps, check marks, timers, step notes, moods, OT session notes, home practice and the photos you add) is saved in the app's own storage on your phone. NeuroRoutine never uploads, syncs or copies it anywhere. We, the developer, have no way to see it.</p>
+  <h2>The NeuroRoutine app</h2>
+  <p>NeuroRoutine keeps its information in the app’s private storage on your phone: check marks, moods after a step, notes, the time spent on a step, OT session notes, the photos you choose for steps or days, your reminder choices, and any activities you add or change.</p>
+  <p>The app does not send this information anywhere. There are no NeuroRoutine servers for it to reach, and nobody at NeuroRoutine can see it.</p>
+  <ul>
+    <li><strong>Photos.</strong> The app asks to use your photos only when you add a picture to a step or a day. A copy is kept inside the app on your phone. It is never uploaded.</li>
+    <li><strong>Notifications.</strong> Reminders are optional and off until you turn them on in Settings, then Reminders. Your phone asks for permission first, and each reminder is scheduled on your phone. No server sends it.</li>
+    <li><strong>Backups.</strong> Export backup, in Settings, then Backup and data, saves one file of your routines, check marks, notes, moods and OT notes. Photos are not inside it. You choose where the file goes, for example Files, AirDrop or Messages, or you can send it to your child’s therapist. NeuroRoutine never receives it. After that, the file is in the hands of whoever you gave it to. Import backup reads a file you pick.</li>
+    <li><strong>Your phone’s own backup.</strong> If you back up your whole phone with iCloud or Google, that backup may include the app’s data. Your phone’s settings control this, not NeuroRoutine.</li>
+    <li><strong>Deleting your data.</strong> Delete the app and the information on your phone goes with it. Files you exported are separate. Delete those yourself.</li>
+  </ul>
+  <p>When the app is installed through TestFlight or an app store, Apple or Google may collect crash reports and usage data under their own policies and your phone’s settings. NeuroRoutine does not control that. See <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a>.</p>
 
-  <h2>No accounts, servers, analytics or tracking</h2>
-  <p>You never create an account. There are no servers behind the app, and it does not send your information over the internet. NeuroRoutine contains no analytics, advertising, tracking or crash-reporting tools, and it does not use any identifier to follow you across apps or websites. On the App Store, NeuroRoutine's privacy label is "Data Not Collected".</p>
+  <h2>This website</h2>
+  <p>This website has no cookies, analytics, advertising scripts or forms, and it collects no personal information. Its fonts and pictures are served from the same place as the pages, so your visit is not shared with other companies.</p>
+  <p>The site is hosted on GitHub Pages. GitHub may keep basic server logs, such as the time of a visit and an IP address, under its own privacy statement. NeuroRoutine does not use them to identify visitors.</p>
 
-  <h2>Photos</h2>
-  <p>NeuroRoutine asks to use your photos only when you choose to add a picture to a step. The picture you pick is copied into the app and stays on your phone. It is not uploaded anywhere.</p>
-
-  <h2>Reminders</h2>
-  <p>Reminders are optional. If you turn them on, your phone asks for permission to show notifications, and each reminder is scheduled on your phone. No server sends it.</p>
-
-  <h2>Backups you control</h2>
-  <p>Export backup saves a file of your routines and notes. You choose where it goes, for example Files, AirDrop or Messages, or you can send it to your child's therapist. Import backup reads a file you pick. NeuroRoutine never receives these files. Once a file leaves the app, the service you send it through has its own privacy terms.</p>
-
-  <h2>Your phone's own backups</h2>
-  <p>If you use iCloud Backup or back up your iPhone to a computer, your phone may include NeuroRoutine's data in that backup. That is handled by Apple under your own settings, not by NeuroRoutine.</p>
-
-  <h2>Apple</h2>
-  <p>When you download NeuroRoutine, Apple handles the download and may share anonymous crash and usage reports with developers if you have opted in on your phone. That is covered by <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>, not by NeuroRoutine.</p>
+  <h2>If you write to us</h2>
+  <p>If you email us, we receive your address and your message. We use them only to reply, and we do not share them. Ask us to delete the conversation and we will.</p>
 
   <h2>Children</h2>
-  <p>NeuroRoutine is meant for parents and caregivers to set up. It collects no personal information from anyone, including children.</p>
+  <p>NeuroRoutine is made for parents and caregivers to use with a child. It does not ask for an account, or for a child’s name or date of birth, and it collects no personal information from anyone, including children.</p>
 
-  <h2>Changes to this policy</h2>
-  <p>If a future version changes how NeuroRoutine handles data, this page will be updated before that version is released, and the date above will change.</p>
+  <h2>Not medical advice</h2>
+  <p>NeuroRoutine is a routine and practice companion. It is not a medical device, and it does not diagnose, treat or replace the advice of your child’s doctor or therapist.</p>
 
-  <h2>Questions</h2>
-  <p>Get in touch through the <a href="support.html">NeuroRoutine support page</a>.</p>
+  <h2>Changes and questions</h2>
+  <p>If this policy changes, the new version will be posted here with a new date, before the change reaches the app. Questions are welcome at <a href="mailto:heyuigeek@gmail.com">heyuigeek@gmail.com</a>, or on the <a href="support.html">support page</a>.</p>
 </main>
-<footer><span>© 2026 NeuroRoutine</span><span><a href="privacy.html">Privacy</a> · <a href="support.html">Support</a></span></footer>
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div>
+      <p>© 2026 NeuroRoutine</p>
+      <p class="fine" style="margin-top:12px">NeuroRoutine supports routines at home. It is not a medical device, and it does not diagnose or treat any condition.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="privacy.html">Privacy</a>
+      <a href="support.html">Support</a>
+      <a href="mailto:heyuigeek@gmail.com">heyuigeek@gmail.com</a>
+    </nav>
+  </div>
+</footer>
 </body>
 </html>
